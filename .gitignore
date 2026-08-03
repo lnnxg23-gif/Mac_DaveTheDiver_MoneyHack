@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.sav
+*.resave
+Dave_the_Diver_backup*/
+.DS_Store
